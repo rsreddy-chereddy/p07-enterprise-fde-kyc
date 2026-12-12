@@ -1,0 +1,12 @@
+# docker compose -f docker-compose.yml up --build 
+services:
+  kyc-api:
+    build: {context: ., dockerfile: Dockerfile}
+    env_file: .env
+    environment: {CRM_BASE_URL: "http://mock-crm:9000"}
+    ports: ["8080:8080"]
+    depends_on: [mock-crm]
+  mock-crm:
+    build: {context: ., dockerfile: Dockerfile}
+    command: uvicorn mock_crm.main:app --host 0.0.0.0 --port 9000
+    ports: ["9000:9000"]

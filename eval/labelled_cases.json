@@ -1,0 +1,13 @@
+[
+  {"form": {"full_name": "Priya Sharma", "date_of_birth": "1990-04-12", "country": "IN", "occupation": "software engineer",
+            "expected_monthly_turnover": 150000, "address": "12 MG Road, Bengaluru"},
+   "documents": {"pan": "INCOME TAX DEPARTMENT Name: PRIYA SHARMA Father: RAKESH SHARMA DOB: 12/04/1990 PAN: ABCPS1234K",
+                 "address_proof": "Electricity bill Customer: Priya Sharma Address: 12 MG Road, Bengaluru 560001"},
+   "expected_fields": {"pan": {"id_number": "ABCPS1234K", "date_of_birth": "1990-04-12"}},
+   "expected_decision": "AUTO_APPROVE"},
+  {"form": {"full_name": "Rahul Fictional Shetty", "date_of_birth": "1975-01-01", "country": "IN", "occupation": "jeweller",
+            "expected_monthly_turnover": 5000000, "address": "Mumbai"},
+   "documents": {"pan": "Name: RAHUL FICTIONAL SHETTY DOB: 01/01/1975 PAN: AAAPR9999Z"},
+   "expected_fields": {"pan": {"id_number": "AAAPR9999Z"}},
+   "expected_decision": "ESCALATE_COMPLIANCE"}
+]
